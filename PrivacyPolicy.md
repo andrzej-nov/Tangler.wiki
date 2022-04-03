@@ -6,7 +6,7 @@ Last updated: March 30, 2022
 
 This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
 
-We use Your Personal data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy. This Privacy Policy has been created with the help of the Privacy Policy Template.
+We do not use any of Your Personal data by the Application. By using the Application, You agree to the statements of collection and use of information in accordance with this Privacy Policy. This Privacy Policy has been created with the help of the Privacy Policy Template.
 
 # Interpretation and Definitions
 ## Interpretation
@@ -45,11 +45,11 @@ For the purposes of this Privacy Policy:
 
 ### Personal Data
 
-While using Our Service, We do not collect any personal data.
+While using Our Application, We do not collect any personal data.
 
 ### Usage Data
 
-Usage Data is not collected when using the Service.
+Usage Data is not collected when using the Application.
 
 ### Use of Your Personal Data
 
@@ -69,11 +69,11 @@ The Company does not disclose Your Personal Data.
 
 ## Children's Privacy
 
-Our Service addresses anyone, including persons under the age of 13. We never collect any personally identifiable information from anyone, including persons under the age of 13.
+Our Application addresses anyone, including persons under the age of 13. We never collect any personally identifiable information from anyone, including persons under the age of 13.
 
 ## Links to Other Websites
 
-Our Service may contain links to other websites that are not operated by Us. If You click on a third party link, You will be directed to that third party's site. We strongly advise You to review the Privacy Policy of every site You visit.
+Our Application may contain links to other websites that are not operated by Us. If You click on a third party link, You will be directed to that third party's site. We strongly advise You to review the Privacy Policy of every site You visit.
 
 We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.
 
@@ -81,7 +81,7 @@ We have no control over and assume no responsibility for the content, privacy po
 
 We may update Our Privacy Policy from time to time. We will notify You of any changes by posting the new Privacy Policy on this page.
 
-We will let You know via email and/or a prominent notice on Our Service, prior to the change becoming effective and update the "Last updated" date at the top of this Privacy Policy.
+We will let You know via email and/or a prominent notice on Our Application, prior to the change becoming effective and update the "Last updated" date at the top of this Privacy Policy.
 
 You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
 
