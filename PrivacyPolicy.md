@@ -4,7 +4,7 @@
 
 Last updated: March 30, 2022
 
-This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
+This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Application and tells You about Your privacy rights and how the law protects You.
 
 We do not use any of Your Personal data by the Application. By using the Application, You agree to the statements of collection and use of information in accordance with this Privacy Policy. This Privacy Policy has been created with the help of the Privacy Policy Template.
 
