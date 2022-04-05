@@ -73,7 +73,7 @@ Our Application addresses anyone, including persons under the age of 13. We neve
 
 ## Links to Other Websites
 
-Our Application may contain links to other websites that are not operated by Us. If You click on a third party link, You will be directed to that third party's site. We strongly advise You to review the Privacy Policy of every site You visit.
+Our Application contain links only to Our personal profiles and email, intended for sole purpose of providing feedback and obtaining help on the Application. There may be some third party links on Our profiles, considered not harmful. We strongly advise You to review the Privacy Policy of every site You visit, though.
 
 We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.
 
